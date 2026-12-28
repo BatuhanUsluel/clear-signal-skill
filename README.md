@@ -1,8 +1,10 @@
 # Monitor public changes with Clear Signal
 
-> A managed Postgres provider adds a free plan in Sydney that stays online when idle. Skip trials.
+> A managed Postgres provider offers a free plan in Sydney that stays online when idle. Skip trials and betas.
 
-Which page would you watch? A plan might show up in a region list, a pricing table or a footnote about idle databases. Clear Signal checks that the **same plan** meets all three conditions. Your agent gets a private feed with links to the original sources.
+Which page would you watch? The answer depends on a pricing table, a region list and an idle policy. The [Sydney comparison](https://tryclearsignal.ai/tools/free-postgres-sydney) found a candidate that only confirmed its location during beta.
+
+Clear Signal checks that the **same plan** meets all three conditions. Your agent gets a private feed with links to the original sources.
 
 A watch is free for 90 days and ends automatically. No account, API key or URL to track. Your agent reads the feed on request or as part of a routine you choose.
 
@@ -14,7 +16,7 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 
 If your agent already has permission to install a specific skill, it can add `--agent codex --yes` for Codex or `--agent claude-code --yes` for Claude Code.
 
-Describe the public change that matters and one near miss to ignore. For example, a competitor pricing change might matter only when it applies to existing customers. An API deprecation might matter only when the shutdown date moves up.
+Describe the public change that matters and one near miss to ignore. For example, a competitor pricing change might matter only when it applies to existing customers. An API deprecation might matter only when the shutdown date moves up. For a dependency upgrade, ask for a [working install](https://tryclearsignal.ai/tools/typescript-eslint-7) and skip issue closures.
 
 [Read the skill](skills/monitor-public-changes/SKILL.md) or [start on the web](https://tryclearsignal.ai/). If you installed the skill from tryclearsignal.ai, you already have the same workflow.
 

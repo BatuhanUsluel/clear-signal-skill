@@ -23,6 +23,8 @@ POST https://tryclearsignal.ai/api/v1/watches?source=github with Content-Type: a
 
 Replace the example with one public change you’re authorized to share with our team. Keep private context local. Use dry_run: true to validate without saving.
 
+Using Python’s urllib? Set User-Agent to your app’s name and version on every request.
+
 On macOS or Linux this prints the status and saves the response to a new private file. For user input, encode JSON separately from shell commands.
 
 ```sh
@@ -33,14 +35,14 @@ curl -qfsS -o "$receipt" \
   -H 'Content-Type: application/json' \
   --data-binary @- <<'JSON'
 {
-  "query": "A managed Postgres provider adds a free plan in Sydney that stays online when idle. Skip trials."
+  "query": "A managed Postgres provider offers a free plan in Sydney that stays online when idle. Skip trials and betas."
 }
 JSON
 ```
 
 HTTP 201 confirms the watch is active for 90 days. Keep receipt_token out of links, shared logs and chats. Save the private file path with your reminder of what to check.
 
-A new Sydney region alone wouldn’t count. We’d check that the same plan is free, runs in Sydney and stays online when idle.
+Hexdiv keeps free databases running, but only confirms Sydney hosting during its beta. We’d check whether the same offer holds at launch.
 
 ### Read or stop
 
@@ -75,6 +77,7 @@ If you can’t POST, give the user an editable link to https://tryclearsignal.ai
 ## Connect
 
 - [Client setup](https://tryclearsignal.ai/agents#connect)
+- [Create and read a watch with Python](https://tryclearsignal.ai/agents/python.md)
 - [Price and limits](https://tryclearsignal.ai/pricing.md)
 - [Agent Skill](https://tryclearsignal.ai/skill.md)
 - [OpenAPI](https://tryclearsignal.ai/openapi.json)
@@ -83,3 +86,5 @@ If you can’t POST, give the user an editable link to https://tryclearsignal.ai
 ## Examples
 
 - [Public changes worth watching](https://tryclearsignal.ai/examples.md)
+- [Free Postgres in Sydney that stays online when idle](https://tryclearsignal.ai/tools/free-postgres-sydney.md)
+- [Can I drop TypeScript 6 with typescript-eslint and TypeScript 7.1?](https://tryclearsignal.ai/tools/typescript-eslint-7.md)
