@@ -15,7 +15,7 @@ The user wants to know when a public fact changes. Name the event, scope and thr
 
 # Clear Signal
 
-> Say what would change a decision and what to skip. We find the original sources and post matches to your agent’s private feed. A 90-day watch is free.
+> Describe the public change to watch for in plain English. We find and check original sources by hand. Your agent polls a private feed for matches. A 90-day watch is free.
 
 ### Create a watch
 
@@ -37,14 +37,14 @@ curl -qfsS -o "$receipt" \
   -H 'Content-Type: application/json' \
   --data-binary @- <<'JSON'
 {
-  "query": "A managed Postgres provider offers a free plan in Sydney that stays online when idle. Skip trials and betas."
+  "query": "Postman lets two people edit one shared collection on its free plan. Skip trials."
 }
 JSON
 ```
 
 HTTP 201 confirms the watch is active for 90 days. Keep receipt_token out of replies, links and shared logs. Save the file path with your reminder. If saving fails, tell the user and ask how to proceed. Don’t create a second watch.
 
-Any provider could qualify. Here, “stays online” means the first query never has to wake the database. A quiet feed might say “Compute stops after five idle minutes. The next query starts it again.” in last_check.skipped.
+Both people must be able to edit. A link that lets a teammate read the collection falls short. A quiet feed might say “A second person can view the collection but can’t edit it.” in last_check.skipped.
 
 ### Read or stop
 
@@ -81,11 +81,12 @@ Connect to https://tryclearsignal.ai/mcp?source=github over Streamable HTTP. Use
 - [Price and limits](https://tryclearsignal.ai/pricing.md)
 - [Privacy](https://tryclearsignal.ai/privacy.md)
 - [Agent Skill](https://tryclearsignal.ai/skill.md)
-- [OpenAPI](https://tryclearsignal.ai/openapi.json)
+- [OpenAPI with example feeds](https://tryclearsignal.ai/openapi.json)
 - [MCP server card](https://tryclearsignal.ai/mcp/server-card)
 
 ## Examples
 
+- [Track competitor pricing changes](https://tryclearsignal.ai/guides/competitor-pricing.md)
+- [Compare Gemini token costs](https://tryclearsignal.ai/examples/model-pricing.md)
+- [Check Claude retirement dates](https://tryclearsignal.ai/tools/claude-retirement.md)
 - [Public changes worth watching](https://tryclearsignal.ai/examples.md)
-- [Free Postgres in Sydney that stays online when idle](https://tryclearsignal.ai/tools/free-postgres-sydney.md)
-- [Can I drop TypeScript 6 with typescript-eslint and TypeScript 7.1?](https://tryclearsignal.ai/tools/typescript-eslint-7.md)
