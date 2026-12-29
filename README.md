@@ -18,8 +18,10 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
+[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.0.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.0/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
+
 <details>
-<summary>Install in Claude Code, Gemini CLI, Antigravity, OpenClaw or Hermes</summary>
+<summary>Install with your agent’s CLI or GitHub CLI</summary>
 
 Pick one method. Each installs the same [skill](skills/monitor-public-changes/SKILL.md). It adds no hooks or background jobs. Connecting over MCP is optional.
 
@@ -54,6 +56,21 @@ Review the source and skill permissions when prompted. Verify with `openclaw ski
 
 ```sh
 hermes skills install BatuhanUsluel/clear-signal-skill/monitor-public-changes
+```
+
+**Pi**
+
+```sh
+pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.0
+```
+
+**GitHub CLI**
+
+Run these commands in the Git repository where you want Codex to use the skill. The first shows the instructions. The second installs them for that project.
+
+```sh
+gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.0
+gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.0 --agent codex
 ```
 
 </details>
