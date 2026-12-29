@@ -19,7 +19,7 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
 <details>
-<summary>Install directly in Claude Code, Gemini CLI or Antigravity</summary>
+<summary>Install in Claude Code, Gemini CLI, Antigravity, OpenClaw or Hermes</summary>
 
 Pick one method. Each installs the same [skill](skills/monitor-public-changes/SKILL.md). It adds no hooks or background jobs. Connecting over MCP is optional.
 
@@ -40,6 +40,20 @@ gemini extensions install https://github.com/BatuhanUsluel/clear-signal-skill
 
 ```sh
 agy plugin install https://github.com/BatuhanUsluel/clear-signal-skill
+```
+
+**OpenClaw**
+
+```sh
+openclaw plugins install clear-signal --marketplace BatuhanUsluel/clear-signal-skill
+```
+
+Review the source and skill permissions when prompted. Verify with `openclaw skills info monitor-public-changes`.
+
+**Hermes Agent**
+
+```sh
+hermes skills install BatuhanUsluel/clear-signal-skill/monitor-public-changes
 ```
 
 </details>
