@@ -1,24 +1,32 @@
 # Monitor public changes with Clear Signal
 
+Give your agent a condition to watch. Our team checks public sources and puts matching changes in a private feed with the original links. A watch is free for 90 days and ends automatically.
+
 > A managed Postgres provider offers a free plan in Sydney that stays online when idle. Skip trials and betas.
 
-Which page would you watch? The answer depends on a pricing table, a region list and an idle policy. The [Sydney comparison](https://tryclearsignal.ai/tools/free-postgres-sydney) found a candidate that only confirmed its location during beta.
+One provider [confirmed Sydney during its beta](https://tryclearsignal.ai/tools/free-postgres-sydney). Does the free plan still run there after launch? And does it stay awake? All three facts have to hold for **the same plan**.
 
-Clear Signal checks whether **one plan** meets every condition, including availability outside beta. Your agent gets a private feed with links to the original sources.
+## Start a watch
 
-A watch is free for 90 days and ends automatically. No account, API key or URL to track. Your agent reads the feed on request or as part of a routine you choose.
+[Use the HTTP API](skills/monitor-public-changes/SKILL.md#create-a-watch) with one sentence. No account, API key or source URL required. Set `dry_run: true` to check the request without saving it.
 
-## Install the agent skill
+[Start on the web](https://tryclearsignal.ai/) or install the skill for future requests.
 
 ```sh
 npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 ```
 
-If your agent already has permission to install a specific skill, it can add `--agent codex --yes` for Codex or `--agent claude-code --yes` for Claude Code.
+For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
-Describe the public change that matters and one near miss to ignore. For example, a competitor pricing change might matter only when it applies to existing customers. An API deprecation might matter only when the shutdown date moves up. For a dependency upgrade, ask for a [working install](https://tryclearsignal.ai/tools/typescript-eslint-7) and skip issue closures.
+## When to revisit a decision
 
-[Read the skill](skills/monitor-public-changes/SKILL.md) or [start on the web](https://tryclearsignal.ai/). If you installed the skill from tryclearsignal.ai, you already have the same workflow.
+Can existing Stripe Billing subscribers move to Managed Payments without going through checkout again?
+
+As of 29 December 2026, [Stripe’s Checkout guide](https://docs.stripe.com/payments/managed-payments/update-checkout) says no. The [migration tool for existing subscriptions](https://docs.lemonsqueezy.com/migration/guide/subscriptions) covers subscriptions coming from Lemon Squeezy.
+
+The change worth watching is a documented path for subscriptions **already on Stripe Billing**. Keep the customer list and migration plan local. A match tells your agent when to reopen that plan.
+
+[Track competitor pricing changes](https://tryclearsignal.ai/guides/competitor-pricing) · [Check a dependency upgrade](https://tryclearsignal.ai/tools/typescript-eslint-7)
 
 ## Connect over MCP
 
