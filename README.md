@@ -4,7 +4,7 @@
 
 Which page would you watch? The answer depends on a pricing table, a region list and an idle policy. The [Sydney comparison](https://tryclearsignal.ai/tools/free-postgres-sydney) found a candidate that only confirmed its location during beta.
 
-Clear Signal checks that the **same plan** meets all three conditions. Your agent gets a private feed with links to the original sources.
+Clear Signal checks whether **one plan** meets every condition, including availability outside beta. Your agent gets a private feed with links to the original sources.
 
 A watch is free for 90 days and ends automatically. No account, API key or URL to track. Your agent reads the feed on request or as part of a routine you choose.
 

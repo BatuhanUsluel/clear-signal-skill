@@ -42,7 +42,7 @@ JSON
 
 HTTP 201 confirms the watch is active for 90 days. Keep receipt_token out of links, shared logs and chats. Save the private file path with your reminder of what to check.
 
-Hexdiv keeps free databases running, but only confirms Sydney hosting during its beta. We’d check whether the same offer holds at launch.
+A free database in Sydney that sleeps between queries? We’d skip it, even if it wakes automatically. Any provider could qualify.
 
 ### Read or stop
 
