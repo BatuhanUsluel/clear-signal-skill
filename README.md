@@ -18,7 +18,7 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
-[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.1.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.1/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
+[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.2.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.2/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
 
 <details>
 <summary>Install with your agent’s CLI or GitHub CLI</summary>
@@ -61,7 +61,7 @@ hermes skills install BatuhanUsluel/clear-signal-skill/monitor-public-changes
 **Pi**
 
 ```sh
-pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.1
+pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.2
 ```
 
 **GitHub CLI**
@@ -69,8 +69,8 @@ pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.1
 Run these commands in the Git repository where you want Codex to use the skill. The first shows the instructions. The second installs them for that project.
 
 ```sh
-gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.1
-gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.1 --agent codex
+gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.2
+gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.2 --agent codex
 ```
 
 </details>
