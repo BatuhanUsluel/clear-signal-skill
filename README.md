@@ -18,7 +18,7 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
-[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.0.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.0/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
+[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.1.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.1/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
 
 <details>
 <summary>Install with your agent’s CLI or GitHub CLI</summary>
@@ -61,7 +61,7 @@ hermes skills install BatuhanUsluel/clear-signal-skill/monitor-public-changes
 **Pi**
 
 ```sh
-pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.0
+pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.1
 ```
 
 **GitHub CLI**
@@ -69,8 +69,8 @@ pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.0
 Run these commands in the Git repository where you want Codex to use the skill. The first shows the instructions. The second installs them for that project.
 
 ```sh
-gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.0
-gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.0 --agent codex
+gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.1
+gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.1 --agent codex
 ```
 
 </details>
@@ -91,11 +91,11 @@ Use [mcp.json](mcp.json) as an example for clients with an `mcpServers` configur
 
 - `request_watch` takes a `query`. Use `dry_run: true` to validate without saving.
 - Keep the returned `receipt_token` private. Use `read_watch` with that key to check for changes. An empty feed can still tell you which source was last checked and when.
-- `stop_watch` erases the watch and its updates.
+- Use `stop_watch` only when asked. It erases the watch and its updates. Remove the saved key after confirmed deletion or expiry.
 
 The fixed `source=github` label counts requests made with these instructions. It contains no user or repository ID.
 
-Our team reads the wording you submit. Share only public details you have permission to send. Keep private plans and customer information local. If your client records tool results in shared history, use the skill’s private file instructions instead.
+Our team reads the wording you submit. Share only public details you have permission to send. Keep private plans and customer information local. Before creating a watch, check whether others can see tool arguments or results. Both can contain the key. If in doubt, use the [private HTTP file](skills/monitor-public-changes/SKILL.md#create-a-watch) or offer a draft.
 
 You can [copy and adapt](LICENSE) these instructions and connection settings for your own agents.
 

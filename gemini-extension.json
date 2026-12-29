@@ -1,5 +1,5 @@
 {
   "name": "clear-signal-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Web monitoring for agents. Watch for changes in competitor pricing, model releases or API deprecations without picking a URL. Our team checks public sources and posts matches to a private feed. Free for 90 days."
 }
