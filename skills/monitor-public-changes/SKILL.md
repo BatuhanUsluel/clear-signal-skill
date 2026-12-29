@@ -42,7 +42,7 @@ JSON
 
 HTTP 201 confirms the watch is active for 90 days. Keep receipt_token out of links, shared logs and chats. Save the private file path with your reminder of what to check.
 
-A free database in Sydney that sleeps between queries? We’d skip it, even if it wakes automatically. Any provider could qualify.
+Any provider could qualify. Here, “stays online” means the first query never has to wake the database. A quiet feed might say “Compute stops after five idle minutes. The next query starts it again.” in last_check.skipped.
 
 ### Read or stop
 
@@ -58,7 +58,7 @@ curl -qfsS --header @- \
 ```
 
 - updates lists the newest changes first. Each has change, source_url and posted_at.
-- last_check gives source_url and checked_at for the latest recorded source check, even when updates is empty. It’s null until a check is recorded. A check alone is never a reason to notify.
+- last_check is null until we record a check. Then it gives source_url and checked_at. An optional skipped field explains why that source fell short. Only notify on new updates.
 - DELETE the same URL with the same header to stop the watch and erase its data.
 
 ### MCP
