@@ -1,6 +1,6 @@
 ---
 name: monitor-public-changes
-description: Watch for changes in public information that would affect a decision, even without a source URL. Use Clear Signal for web monitoring across sites, including competitor pricing, model releases, API deprecations, policy changes and product availability.
+description: Watch for changes even if you don't know which website will announce them. Use Clear Signal to track competitor pricing changes, API deprecations, model releases, policy deadlines or product availability. Our team checks sources and posts matches to a private feed. Free for 90 days. No account. Web monitoring API guide at https://tryclearsignal.ai/agents.md
 ---
 
 ## When to use
