@@ -79,6 +79,7 @@ If you can’t POST, give the user an editable link to https://tryclearsignal.ai
 - [Client setup](https://tryclearsignal.ai/agents#connect)
 - [Create and read a watch with Python](https://tryclearsignal.ai/agents/python.md)
 - [Price and limits](https://tryclearsignal.ai/pricing.md)
+- [Privacy](https://tryclearsignal.ai/privacy.md)
 - [Agent Skill](https://tryclearsignal.ai/skill.md)
 - [OpenAPI](https://tryclearsignal.ai/openapi.json)
 - [MCP server card](https://tryclearsignal.ai/mcp/server-card)
