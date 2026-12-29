@@ -1,0 +1,14 @@
+{
+  "name": "clear-signal-plugins",
+  "description": "Give your agent a public change to watch with Clear Signal.",
+  "owner": {
+    "name": "Clear Signal"
+  },
+  "plugins": [
+    {
+      "name": "clear-signal",
+      "source": "./",
+      "description": "Web monitoring without a fixed URL. Track competitor pricing, API deprecations or model releases. Get a private feed with links to the original sources."
+    }
+  ]
+}

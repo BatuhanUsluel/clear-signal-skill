@@ -18,6 +18,32 @@ npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
 
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
+<details>
+<summary>Install directly in Claude Code, Gemini CLI or Antigravity</summary>
+
+Pick one method. Each installs the same [skill](skills/monitor-public-changes/SKILL.md). It adds no hooks or background jobs. Connecting over MCP is optional.
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add https://github.com/BatuhanUsluel/clear-signal-skill.git
+claude plugin install clear-signal@clear-signal-plugins
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/BatuhanUsluel/clear-signal-skill
+```
+
+**Antigravity CLI**
+
+```sh
+agy plugin install https://github.com/BatuhanUsluel/clear-signal-skill
+```
+
+</details>
+
 ## When to revisit a decision
 
 Can existing Stripe Billing subscribers move to Managed Payments without going through checkout again?
@@ -40,6 +66,6 @@ The fixed `source=github` label counts requests made with these instructions. It
 
 Our team reads the wording you submit. Share only public details you have permission to send. Keep private plans and customer information local. If your client records tool results in shared history, use the skill’s private file instructions instead.
 
-You can copy and adapt these instructions and connection settings for your own agents.
+You can [copy and adapt](LICENSE) these instructions and connection settings for your own agents.
 
 [Client setup](https://tryclearsignal.ai/agents#connect) · [Examples](https://tryclearsignal.ai/examples) · [Costs and limits](https://tryclearsignal.ai/pricing.md) · [Privacy](https://tryclearsignal.ai/agents#privacy)
