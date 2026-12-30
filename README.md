@@ -75,6 +75,20 @@ gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.2 
 
 </details>
 
+## Revisit a no-bid
+
+Would you put a deal back on the agenda if the buyer dropped the one term you couldn’t accept?
+
+On December 16, The Citadel dropped a source code escrow requirement and gave bidders an extra week. A software vendor that passed over escrow has a reason to look again. A team that can’t launch until August still misses the July deadline.
+
+[Check the two decisions against the RFP](examples/27011-CC.md) or try the [no-bid skill](skills/revisit-no-bids/SKILL.md) with one line from your own bid log.
+
+```sh
+npx skills add BatuhanUsluel/clear-signal-skill --skill revisit-no-bids
+```
+
+A review uses your agent’s own search. If you want Clear Signal to follow a requirement, share just the public condition. Keep your reasons and the rest of the log local.
+
 ## When to revisit a decision
 
 Can existing Stripe Billing subscribers move to Managed Payments without going through checkout again?

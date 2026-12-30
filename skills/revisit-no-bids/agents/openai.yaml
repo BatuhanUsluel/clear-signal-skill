@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisit no-bids"
+  short_description: "Check if an amendment changes a bid decision"
+  default_prompt: "Use $revisit-no-bids to check whether the requirement we passed on still applies."
