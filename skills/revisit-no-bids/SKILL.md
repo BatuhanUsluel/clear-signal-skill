@@ -1,7 +1,7 @@
 ---
 name: revisit-no-bids
 description: Recheck a declined public RFP or tender against the buyer’s amendments. Use when a seller asks whether a previous no-bid is worth reopening or wants to follow the requirement that ruled it out. Skip new bid searches and proposal drafting.
-license: See https://github.com/BatuhanUsluel/clear-signal-skill/blob/main/LICENSE
+license: See https://github.com/tryclearsignal/clear-signal-skill/blob/main/LICENSE
 metadata:
   version: "1.0.0"
 ---

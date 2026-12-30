@@ -13,12 +13,12 @@ One provider [confirmed Sydney during its beta](https://tryclearsignal.ai/tools/
 [Start on the web](https://tryclearsignal.ai/) or install the skill for future requests.
 
 ```sh
-npx skills add BatuhanUsluel/clear-signal-skill --skill monitor-public-changes
+npx skills add tryclearsignal/clear-signal-skill --skill monitor-public-changes
 ```
 
 For an authorized unattended install, add `--agent codex --yes` or `--agent claude-code --yes`. Your agent can read the feed on request or during a routine you choose.
 
-[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.2.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/BatuhanUsluel/clear-signal-skill/blob/v1.0.2/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
+[Download the skill for Claude](https://tryclearsignal.ai/downloads/monitor-public-changes-1.0.2.zip) and [upload the ZIP](https://support.claude.com/en/articles/12512180-use-skills-in-claude). It contains one [Markdown file](https://github.com/tryclearsignal/clear-signal-skill/blob/v1.0.2/skills/monitor-public-changes/SKILL.md). If your agent can’t keep the feed key private between sessions, it can prepare a watch for you to review.
 
 <details>
 <summary>Install with your agent’s CLI or GitHub CLI</summary>
@@ -28,26 +28,26 @@ Pick one method. Each installs the same [skill](skills/monitor-public-changes/SK
 **Claude Code**
 
 ```sh
-claude plugin marketplace add https://github.com/BatuhanUsluel/clear-signal-skill.git
+claude plugin marketplace add https://github.com/tryclearsignal/clear-signal-skill.git
 claude plugin install clear-signal@clear-signal-plugins
 ```
 
 **Gemini CLI**
 
 ```sh
-gemini extensions install https://github.com/BatuhanUsluel/clear-signal-skill
+gemini extensions install https://github.com/tryclearsignal/clear-signal-skill
 ```
 
 **Antigravity CLI**
 
 ```sh
-agy plugin install https://github.com/BatuhanUsluel/clear-signal-skill
+agy plugin install https://github.com/tryclearsignal/clear-signal-skill
 ```
 
 **OpenClaw**
 
 ```sh
-openclaw plugins install clear-signal --marketplace BatuhanUsluel/clear-signal-skill
+openclaw plugins install clear-signal --marketplace tryclearsignal/clear-signal-skill
 ```
 
 Review the source and skill permissions when prompted. Verify with `openclaw skills info monitor-public-changes`.
@@ -55,13 +55,13 @@ Review the source and skill permissions when prompted. Verify with `openclaw ski
 **Hermes Agent**
 
 ```sh
-hermes skills install BatuhanUsluel/clear-signal-skill/monitor-public-changes
+hermes skills install tryclearsignal/clear-signal-skill/monitor-public-changes
 ```
 
 **Pi**
 
 ```sh
-pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.2
+pi install git:github.com/tryclearsignal/clear-signal-skill@v1.0.2
 ```
 
 **GitHub CLI**
@@ -69,8 +69,8 @@ pi install git:github.com/BatuhanUsluel/clear-signal-skill@v1.0.2
 Run these commands in the Git repository where you want Codex to use the skill. The first shows the instructions. The second installs them for that project.
 
 ```sh
-gh skill preview BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.2
-gh skill install BatuhanUsluel/clear-signal-skill monitor-public-changes@v1.0.2 --agent codex
+gh skill preview tryclearsignal/clear-signal-skill monitor-public-changes@v1.0.2
+gh skill install tryclearsignal/clear-signal-skill monitor-public-changes@v1.0.2 --agent codex
 ```
 
 </details>
@@ -84,7 +84,7 @@ On December 16, The Citadel dropped a source code escrow requirement and gave bi
 [Check the two decisions against the RFP](examples/27011-CC.md) or try the [no-bid skill](skills/revisit-no-bids/SKILL.md) with one line from your own bid log.
 
 ```sh
-npx skills add BatuhanUsluel/clear-signal-skill --skill revisit-no-bids
+npx skills add tryclearsignal/clear-signal-skill --skill revisit-no-bids
 ```
 
 A review uses your agent’s own search. If you want Clear Signal to follow a requirement, share just the public condition. Keep your reasons and the rest of the log local.
